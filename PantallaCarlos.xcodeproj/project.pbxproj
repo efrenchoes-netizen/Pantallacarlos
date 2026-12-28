@@ -1,0 +1,5 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56;
+  objects = { /* Minimal placeholder project; open in Xcode on a Mac to generate full target settings. */ };
+  rootObject = 000000000000000000000001;
+}
