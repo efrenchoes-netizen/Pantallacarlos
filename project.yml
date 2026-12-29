@@ -35,3 +35,4 @@ targets:
         CODE_SIGNING_ALLOWED: "NO"
         # Sin CODE_SIGN_ENTITLEMENTS a propósito: el entitlement
         # CarPlay Video + Audio aún no lo concede Apple.
+# reintento compilacion 28-dic
